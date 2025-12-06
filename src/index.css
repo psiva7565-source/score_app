@@ -1,0 +1,51 @@
+body{
+     background-color: hsl(250 30% 8%) !important;
+     min-height: 100vh;
+     overflow: hidden;
+}
+.card{
+    background-color: hsl(250 30% 12%) !important;
+    border-radius: 20px !important;
+}
+.num{
+    background: hsl(355 90% 45%);
+    color: white;
+    border-radius:50px !important;
+}
+.add1{
+    background: hsl(197 90% 45%);
+    color: white;
+    border-radius:15px !important;
+    
+}
+.add2{
+    background-color: hsl(32 93% 46%);
+    color: white;
+    border-radius:15px !important;
+
+}
+.add3{
+    background: hsl(61 90% 45%);
+    color: white;
+    border-radius:15px !important;
+
+}
+.add4{
+    background: hsl(249 93% 46%);
+    color: white;
+    border-radius:15px !important;
+
+}
+.add5{
+    background: hsl(16 93% 46%);
+    color: white;
+    border-radius:15px !important;
+
+}
+.add6{
+    background: hsl(296 93% 46%);
+    color: white;
+    border-radius:15px !important;
+
+}
+
